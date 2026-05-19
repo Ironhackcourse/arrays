@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/css/style.css" />
+    <title>Arrays</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="exercise card">
+        <h2>Ejercicio 1 | Pasajeros a bordo</h2>
+        <ul id="lista-pasajeros"></ul>
+        <div class="btn-container">
+          <button onclick="eliminarPasajero()">
+            1. Cancelar 2 Últimos Pasajeros
+          </button>
+          <button onclick="agregarPasajero()">
+            2. Agregar 2 Nuevos Pasajeros
+          </button>
+          <button onclick="sustituirPasajero()">3. Sustituir Segundo Pasajero</button>
+          <button onclick="buscarPasajero()">4. Buscar Pasajero</button>
+          <button onclick="zarBarco()">5. Zarpar el Barco</button>
+
+        </div>
+        <input type="text" id="nombre-pasajero" placeholder="Nombre del pasajero a buscar" />
+        <div
+          id="mensaje-titanic"
+          class="result-box text-result"
+        ></div>
+      </div>
+    </div>
+    <script src="src/js/main.js"></script>
+  </body>
+</html>
